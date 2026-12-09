@@ -1,4 +1,4 @@
-# Hi, I’m Yara Mohamed Mostafa 🌸
+# Hi, I’m Yara Mohamed 🌸
 
 **Data Analysis · UX Design · Game Development · Art**
 
